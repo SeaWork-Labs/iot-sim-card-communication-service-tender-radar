@@ -1,0 +1,19 @@
+display_name: "物联网卡通讯服务招投标商机雷达"
+display_name_en: "IoT SIM Card Communication Service Tender Radar"
+short_description: "发现物联网卡通讯服务商机，核验卡数量、网络制式、流量套餐与流量池规则、资费计费及实名合规"
+description: "查询以物联网卡通讯服务（物联网卡与物联卡的供卡开户、连接与流量套餐、流量池、短信与定向访问、连接管理平台与实名合规、续费续约与框架协议）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选，输出清单；默认全国近30天第1页，分析默认近6个月采样。区分供卡开户、连接与流量服务、连接管理平台、续费续约与框架协议四类形态；仅写「物联网卡」「物联卡」而未披露是通讯服务还是卡板与模组货物、物联网终端、平台软件开发、5G专网建设、专线带宽或同词异义品类的，标「通服标的待核验」；未披露卡数量与在网规模、运营商与网络制式、流量套餐与流量池规则、资费与计费方式、服务期与SLA、实名与合规要求的标「通服范围待核验」。数量、资费、制式与服务期以公告原文为准，不预设运营商与套餐，不代为选型或投标。排除卡板与通信模组等货物采购、物联网终端与传感设备、物联网平台软件开发、公众移动通信套餐、5G专网与基站设备、网络专线与出口带宽、短信营销与呼叫中心、视频监控与车联网终端集成。"
+default_prompt: "使用 $iot-sim-card-communication-service-tender-radar 查找物联网卡通讯服务商机，并依据公告核验卡数量与在网规模、运营商与网络制式、流量套餐与流量池规则、资费与计费方式、服务期与SLA及实名与合规要求。"
+examples_zh:
+  - "查全国近30天物联网卡通讯服务项目的招标公告，先看第1页。"
+  - "核验这份物联网卡通讯服务公告是否写明卡数量与在网规模、运营商与网络制式、流量套餐与流量池规则、资费与计费方式、服务期与SLA、实名与合规要求。"
+  - "分析近6个月物联网卡通讯服务公告的地区分布，区分供卡开户、连接与流量服务、连接管理平台、续费续约与框架协议，说明样本范围与限制。"
+examples_en:
+  - "Find IoT SIM card communication service tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this IoT SIM card service tender states card counts and active connections, carriers and network modes, data plan and shared pool rules, tariffs and billing, service term and SLA, and identity compliance requirements."
+  - "Analyze the regional distribution of IoT SIM card communication service notices over the last six months, separating provisioning, connectivity and data services, management platforms, and renewals with framework deals, and state the sample limits."
+interface:
+  display_name: "物联网卡通讯服务招投标商机雷达"
+  short_description: "发现物联网卡通讯服务商机，核验卡数量、网络制式、流量套餐与流量池规则、资费计费及实名合规"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $iot-sim-card-communication-service-tender-radar 查找并核验物联网卡通讯服务商机。"
